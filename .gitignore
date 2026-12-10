@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.bak
+
+# Generated renders and audio (regenerate with the commands in README)
+out*.mp4
+preview_full*.mp4
+*.wav
+*.mp3
+!dot-scene/music/bed.wav
+shots/
+
+# Scratch
+work/
+assets/cache/
+old_v1/
